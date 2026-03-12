@@ -1,0 +1,17 @@
+@use '@angular/material' as mat;
+@include mat.core();
+
+$primary-palette: mat.define-palette(mat.$indigo-palette);
+$accent-palette: mat.define-palette(mat.$blue-palette, A200, A100, A400);
+$theme: mat.define-light-theme((
+  color: (primary: $primary-palette, accent: $accent-palette),
+  typography: mat.define-typography-config(),
+  density: 0,
+));
+
+@include mat.all-component-themes($theme);
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Roboto', sans-serif; background: #f5f7fa; }
+h2 { margin: 0 0 8px 0; }
+mat-card-content { padding: 16px !important; }
