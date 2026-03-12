@@ -143,7 +143,7 @@ hr-management/
 **Akilan S** — Full Stack Developer (.NET + Angular)  
 📧 [s.akilanselvam@gmail.com]  
 🌐 [https://akilans-portfolio.netlify.app](https://akilans-portfolio.netlify.app)  
-💼 3.5 Years Experience | Doha, Qatar (Available)
+💼 3.5 Years Experience 
 
 ---
 
