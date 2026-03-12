@@ -1,7 +1,7 @@
 # 🏢 HR Management System
 
-A full-stack **HR Management System** built with **Angular 17 + .NET 8 Web API + SQL Server**.  
-Designed to showcase real-world enterprise skills for a Qatar-based job application.
+A full-stack **HR Management System** built with **Angular + .NET Web API + SQL Server**.  
+
 
 ---
 
@@ -9,8 +9,8 @@ Designed to showcase real-world enterprise skills for a Qatar-based job applicat
 
 | Layer | Technology |
 |-------|-----------|
-| Frontend | Angular 17, Angular Material, TypeScript |
-| Backend | .NET 8 Web API, C#, Entity Framework Core 8 |
+| Frontend | Angular , Angular Material, TypeScript |
+| Backend | .NET  Web API, C#, Entity Framework Core  |
 | Database | SQL Server (auto-migrated with seed data) |
 | Auth | JWT Bearer Token, Role-based Access Control |
 | API Docs | Swagger / OpenAPI |
@@ -141,7 +141,7 @@ hr-management/
 ## 👨‍💻 Developer
 
 **Akilan S** — Full Stack Developer (.NET + Angular)  
-📧 [Your Email]  
+📧 [s.akilanselvam@gmail.com]  
 🌐 [https://akilans-portfolio.netlify.app](https://akilans-portfolio.netlify.app)  
 💼 3.5 Years Experience | Doha, Qatar (Available)
 
